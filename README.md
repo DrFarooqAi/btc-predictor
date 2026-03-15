@@ -2,6 +2,8 @@
 
 100% Free · Open Source · Runs Locally · No API Keys · No Subscriptions
 
+![Bitcoin Price Predictor Screenshot](btc.PNG)
+
 ## What it does
 - Fetches real Bitcoin price data (yfinance - free)
 - Calculates 10+ technical indicators (RSI, MACD, Bollinger Bands, ATR, Stochastic...)
