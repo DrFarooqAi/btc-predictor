@@ -223,6 +223,16 @@ stButton > button {
     50% { opacity: 0.4; box-shadow: 0 0 2px #ef4444; }
 }
 
+/* Cyberpunk name glow */
+@keyframes cyberGlow {
+    0%, 100% { text-shadow: 0 0 8px #00f0ff, 0 0 20px #00f0ff44; }
+    50% { text-shadow: 0 0 12px #00f0ff, 0 0 30px #00f0ff88, 0 0 50px #00f0ff22; }
+}
+@keyframes cyberGlow2 {
+    0%, 100% { text-shadow: 0 0 8px #ff00ff, 0 0 20px #ff00ff44; }
+    50% { text-shadow: 0 0 12px #ff00ff, 0 0 30px #ff00ff88, 0 0 50px #ff00ff22; }
+}
+
 /* Moving red LIVE strip at the very top */
 .live-strip {
     position: fixed;
@@ -441,6 +451,13 @@ with st.sidebar:
         <div style='display:flex; align-items:center; justify-content:center; gap:6px; margin-top:10px;'>
             <span class='live-dot'></span>
             <span style='font-size:0.7rem; font-weight:600; color:#ef4444; letter-spacing:0.08em;'>LIVE</span>
+        </div>
+        <div style='margin-top:18px; padding-top:14px; border-top:1px solid #1e293b;'>
+            <div style='font-family:"JetBrains Mono",monospace; font-size:0.85rem; letter-spacing:0.12em; text-align:center;'>
+                <span style='color:#00f0ff; animation:cyberGlow 2s ease-in-out infinite;'>Dr</span>
+                <span style='color:#ff00ff; animation:cyberGlow2 2s ease-in-out infinite 0.5s;'> Farooq</span>
+            </div>
+            <div style='font-family:"JetBrains Mono",monospace; font-size:0.6rem; letter-spacing:0.18em; text-transform:uppercase; text-align:center; margin-top:4px; color:#00f0ff88;'>Bitcoin App Live</div>
         </div>
     </div>
     """, unsafe_allow_html=True)
